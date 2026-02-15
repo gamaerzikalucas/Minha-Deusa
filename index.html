@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Dia dos Namorados ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffafcc, #ff4d6d, #c9184a);
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    text-shadow: 2px 2px 15px rgba(0,0,0,0.4);
+}
+
+header h2 {
+    margin-top: 15px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    color: #ffe5ec;
+}
+
+header p {
+    margin-top: 25px;
+    font-size: 1.3rem;
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* LOVE BOX */
+.love-box {
+    margin: 60px auto;
+    max-width: 900px;
+    background: rgba(255,255,255,0.1);
+    padding: 50px;
+    border-radius: 30px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+.love-box h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.love-box p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.signature {
+    margin-top: 20px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: #ffe5ec;
+}
+
+/* GALERIA */
+.galeria {
+    padding: 80px 20px;
+}
+
+.galeria h3 {
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.grid-fotos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.grid-fotos img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.grid-fotos img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-img {
+    display: block;
+    margin: auto;
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 20px;
+    animation: zoom 0.4s ease;
+}
+
+@keyframes zoom {
+    from {transform: scale(0.7);}
+    to {transform: scale(1);}
+}
+
+.fechar {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: rgba(0,0,0,0.3);
+    margin-top: 80px;
+}
+
+/* CORAÇÕES */
+.heart {
+    position: fixed;
+    top: -10px;
+    color: #fff;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+
+/* BOTÃO MÚSICA */
+#botaoMusica {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ff4d6d, #ff8fab);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+#botaoMusica:hover {
+    transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Feliz Dia dos Namorados ❤️</h1>
+<h2>Para o amor da minha vida</h2>
+<p>
+Hoje, 14 de Fevereiro, eu só quero te lembrar o quanto você é especial para mim.
+Desde que você entrou na minha vida, tudo ficou mais bonito, mais leve e mais cheio de amor.
+</p>
+</header>
+
+<section class="love-box">
+<h3>Uma Mensagem Só Para Você 💖</h3>
+<p>
+Cada sorriso seu ilumina meus dias. Cada abraço seu é o meu lugar favorito no mundo.
+Eu sou grato por cada momento ao seu lado.
+Que a gente continue construindo nossa história para sempre.
+</p>
+<div class="signature">
+Com todo meu amor,<br>
+SEU NENECOO
+</div>
+</section>
+
+<section class="galeria">
+<h3>Nossa História em Fotos 📸💖</h3>
+<div class="grid-fotos">
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+<img src="foto4.jpg">
+<img src="foto5.jpg">
+<img src="foto6.jpg">
+<img src="foto7.jpg">
+</div>
+</section>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+<span class="fechar">&times;</span>
+<img class="modal-img" id="imgGrande">
+</div>
+
+<footer>
+Nosso amor começou em 26/10/2023 ❤️<br>
+E vai durar para sempre.
+</footer>
+
+<audio id="musica" loop>
+<source src="photograph.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<button id="botaoMusica" onclick="tocarMusica()">
+💖 Tocar Nossa Música
+</button>
+
+<script>
+// CORAÇÕES
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.innerHTML = '❤️';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+    heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+}
+setInterval(createHeart, 300);
+
+// MÚSICA
+function tocarMusica() {
+    const musica = document.getElementById("musica");
+    musica.play();
+    document.getElementById("botaoMusica").innerHTML = "🎶 Tocando...";
+}
+
+// MODAL
+const imagens = document.querySelectorAll(".grid-fotos img");
+const modal = document.getElementById("modal");
+const imgGrande = document.getElementById("imgGrande");
+const fechar = document.querySelector(".fechar");
+
+imagens.forEach(img => {
+    img.addEventListener("click", () => {
+        modal.style.display = "block";
+        imgGrande.src = img.src;
+    });
+});
+
+fechar.onclick = () => modal.style.display = "none";
+modal.onclick = (e) => {
+    if (e.target !== imgGrande) modal.style.display = "none";
+}
+</script>
+
+</body>
+</html>
